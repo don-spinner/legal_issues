@@ -1,4 +1,4 @@
-# Requirements Risk Assessment — MVP v0.1
+# Requirements Risk Assessment — MVP v0.2
 
 ## Run
 Open `index.html` in any modern browser. No server, installation, or internet connection is required for the application itself.
@@ -19,3 +19,10 @@ This is an educational screening prototype. It does not establish legal complian
 2. Add a test matrix with expected findings and false-positive/false-negative analysis.
 3. Refine legal applicability and version the rules against authoritative text.
 4. Add JSON export and support for multiple requirements.
+
+
+## Evidence register (v0.2)
+Open Evidence & Documentation to record a justification, document reference and self-declared status for each answer. Legal findings remain separate from evidence review. References are not validated; planned evidence is not proof of implementation. No files are uploaded or persisted; export the report before closing. Changing an answer clears its evidence; changing requirement or loading an example clears all evidence.
+
+## Deployment
+Upload index.html and README.md to a new branch, test locally, then merge into the GitHub Pages publishing branch. Preserve v0.1 with a tag.
